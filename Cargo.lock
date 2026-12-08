@@ -1310,7 +1310,7 @@ checksum = "3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59"
 [[package]]
 name = "smearor-commons-buffer"
 version = "0.1.0"
-source = "git+https://github.com/smearor/smearor-commons.git#197151b7ad6d1c80458f3422c86c545291d7751f"
+source = "git+https://github.com/smearor/smearor-commons.git#94242f1687d78e62f6817a3f61820d03e81a8d0f"
 dependencies = [
  "serde",
  "smearor-commons-color",
@@ -1321,7 +1321,7 @@ dependencies = [
 [[package]]
 name = "smearor-commons-color"
 version = "0.1.0"
-source = "git+https://github.com/smearor/smearor-commons.git#197151b7ad6d1c80458f3422c86c545291d7751f"
+source = "git+https://github.com/smearor/smearor-commons.git#94242f1687d78e62f6817a3f61820d03e81a8d0f"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -1330,7 +1330,7 @@ dependencies = [
 [[package]]
 name = "smearor-commons-font"
 version = "0.1.0"
-source = "git+https://github.com/smearor/smearor-commons.git#197151b7ad6d1c80458f3422c86c545291d7751f"
+source = "git+https://github.com/smearor/smearor-commons.git#94242f1687d78e62f6817a3f61820d03e81a8d0f"
 dependencies = [
  "ab_glyph",
  "serde",
@@ -1341,7 +1341,7 @@ dependencies = [
 [[package]]
 name = "smearor-commons-geometry"
 version = "0.1.0"
-source = "git+https://github.com/smearor/smearor-commons.git#197151b7ad6d1c80458f3422c86c545291d7751f"
+source = "git+https://github.com/smearor/smearor-commons.git#94242f1687d78e62f6817a3f61820d03e81a8d0f"
 dependencies = [
  "ab_glyph",
  "serde",
